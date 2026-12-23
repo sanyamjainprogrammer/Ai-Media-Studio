@@ -19,3 +19,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+If you were instead asking **about the model `abhisharma/saniya` itself**, it is a community-uploaded Ollama model (`abhisharma/saniya:latest`) based on a **7.25B Llama architecture** (`Q4_0` quantization, ~4.1 GB) configured with a custom uncensored/NSFW roleplay system prompt.
+
+---
